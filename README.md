@@ -1,8 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4338ca,50:7c3aed,100:0891b2&height=210&section=header&text=Manya&fontSize=65&fontColor=ffffff&animation=fadeIn&desc=Explore%20%7C%20Create%20%7C%20Improve&descAlignY=75" alt="Manya" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4338ca,50:7c3aed,100:0891b2&height=240&section=header&text=Manya&fontSize=65&fontColor=ffffff&desc=Explore%20%7C%20Create%20%7C%20Improve&descAlignY=68" alt="Manya" />
 
-[![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=8B5CF6&center=true&vCenter=true&width=520&lines=Welcome+to+my+GitHub;Exploring+technology;Learning+through+projects)](https://github.com/manyavasu2006)
+[![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=8B5CF6&center=true&vCenter=true&width=650&height=65&lines=Welcome+to+my+GitHub;Exploring+technology;Learning+by+building)](https://github.com/manyavasu2006)
+
+**Explore · Create · Improve**
 
 </div>
 
